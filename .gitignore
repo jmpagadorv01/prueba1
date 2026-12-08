@@ -1,4 +1,5 @@
 *.class
 compilados
 lib
+herramientas/spotbugs-4.10.5/
 
